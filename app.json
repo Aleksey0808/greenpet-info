@@ -1,0 +1,127 @@
+{
+  "expo": {
+    "name": "GreenPet Info",
+    "slug": "greenpetinfo",
+    "scheme": "greenpetinfo",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/logoAndroid.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/logoAndroid.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "googleServicesFile": "./app/GoogleService-Info.plist",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "This app requires access to your photo library to upload and display images.",
+        "NSPhotoLibraryAddUsageDescription": "This app requires permission to save images to your photo library.",
+        "NSCameraUsageDescription": "This app requires access to your camera to take photos.",
+        "NSLocationWhenInUseUsageDescription": "This app does not use location services, but third-party libraries like AppsFlyer or Firebase may request this permission to improve performance or functionality.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "This app does not access your location. Location permissions may be requested by integrated libraries (e.g., AppsFlyer) but are not used directly by this app.",
+        "SKAdNetworkItems": [
+          {
+            "SKAdNetworkIdentifier": "v9wttpbfk9.skadnetwork"
+          },
+          {
+            "SKAdNetworkIdentifier": "n38lu8286q.skadnetwork"
+          },
+          {
+            "SKAdNetworkIdentifier": "cstr6suwn9.skadnetwork"
+          },
+          {
+            "SKAdNetworkIdentifier": "eqhxz8m8av.skadnetwork"
+          }
+        ]
+      },
+      "bundleIdentifier": "com.grrreenpetinfoo",
+      "associatedDomains": [
+        "greenpetinfo.onelink.me"
+      ]
+    },
+    "android": {
+      "workflow": "managed",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logoAndroid.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.grrreenpetinfoo",
+      "permissions": [
+        "com.google.android.gms.permission.AD_ID",
+        "android.permission.CAMERA",
+        "android.permission.INTERNET",
+        "android.permission.RECORD_AUDIO"
+      ],
+      "googleServicesFile": "./app/google-services.json"
+    },
+    "web": {
+      "favicon": "./assets/logoAndroid.png"
+    },
+    "plugins": [
+      [
+        "onesignal-expo-plugin",
+        {
+          "mode": "production"
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "useFrameworks": "static",
+            "deploymentTarget": "15.1",
+            "stripDebugSymbols": true,
+            "enableBitcode": false
+          },
+          "android": {
+            "enableProguardInReleaseBuilds": true,
+            "extraGradlePlugins": {
+              "com.google.gms.google-services": "4.4.2"
+            },
+            "extraAppGradlePlugins": [
+              "com.google.gms.google-services"
+            ],
+            "extraDependencies": [
+              "implementation platform('com.google.firebase:firebase-bom:33.3.0')",
+              "implementation 'com.google.firebase:firebase-analytics'"
+            ],
+            "enableMinifyInReleaseBuilds": true
+          }
+        }
+      ],
+      "react-native-appsflyer"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "79c4efbf-1f1c-4a49-9aa3-68a440f350b6",
+        "build": {
+          "experimental": {
+            "ios": {
+              "appExtensions": [
+                {
+                  "targetName": "OneSignalNotificationServiceExtension",
+                  "bundleIdentifier": "com.grrreenpetinfoo.OneSignalNotificationServiceExtension",
+                  "entitlements": {
+                    "com.apple.security.application-groups": [
+                      "group.com.grrreenpetinfoo.onesignal"
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "runtimeVersion": "1.0.0",
+    "updates": {
+      "requestHeaders": {
+        "expo-channel-name": "greenpetinfo"
+      },
+      "url": "https://u.expo.dev/79c4efbf-1f1c-4a49-9aa3-68a440f350b6"
+    }
+  }
+}
