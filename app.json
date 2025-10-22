@@ -1,27 +1,25 @@
 {
   "expo": {
-    "name": "GreenPet Info",
+    "name": "GreenPet Info", 
     "slug": "greenpetinfo",
     "scheme": "greenpetinfo",
     "version": "1.0.0",
     "orientation": "default",
-    "icon": "./assets/logoAndroid.png",
+    "icon": "./assets/logoIos.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/logoAndroid.png",
+      "image": "./assets/logoIos.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
     "ios": {
       "supportsTablet": false,
-      "googleServicesFile": "./app/GoogleService-Info.plist",
       "infoPlist": {
         "NSPhotoLibraryUsageDescription": "This app requires access to your photo library to upload and display images.",
         "NSPhotoLibraryAddUsageDescription": "This app requires permission to save images to your photo library.",
         "NSCameraUsageDescription": "This app requires access to your camera to take photos.",
         "NSLocationWhenInUseUsageDescription": "This app does not use location services, but third-party libraries like AppsFlyer or Firebase may request this permission to improve performance or functionality.",
-        "NSLocationAlwaysAndWhenInUseUsageDescription": "This app does not access your location. Location permissions may be requested by integrated libraries (e.g., AppsFlyer) but are not used directly by this app.",
         "SKAdNetworkItems": [
           {
             "SKAdNetworkIdentifier": "v9wttpbfk9.skadnetwork"
@@ -37,7 +35,7 @@
           }
         ]
       },
-      "bundleIdentifier": "com.grrreenpetinfoo",
+      "bundleIdentifier": "com.greeenppettinffoo",
       "associatedDomains": [
         "greenpetinfo.onelink.me"
       ]
@@ -45,10 +43,10 @@
     "android": {
       "workflow": "managed",
       "adaptiveIcon": {
-        "foregroundImage": "./assets/logoAndroid.png",
+        "foregroundImage": "./assets/logoIos.png",
         "backgroundColor": "#ffffff"
       },
-      "package": "com.grrreenpetinfoo",
+      "package": "com.greeenppettinffoo",
       "permissions": [
         "com.google.android.gms.permission.AD_ID",
         "android.permission.CAMERA",
@@ -58,7 +56,7 @@
       "googleServicesFile": "./app/google-services.json"
     },
     "web": {
-      "favicon": "./assets/logoAndroid.png"
+      "favicon": "./assets/logoIos.png"
     },
     "plugins": [
       [
@@ -91,8 +89,7 @@
             "enableMinifyInReleaseBuilds": true
           }
         }
-      ],
-      "react-native-appsflyer"
+      ]
     ],
     "extra": {
       "eas": {
@@ -103,10 +100,10 @@
               "appExtensions": [
                 {
                   "targetName": "OneSignalNotificationServiceExtension",
-                  "bundleIdentifier": "com.grrreenpetinfoo.OneSignalNotificationServiceExtension",
+                  "bundleIdentifier": "com.greeenppettinffoo.OneSignalNotificationServiceExtension",
                   "entitlements": {
                     "com.apple.security.application-groups": [
-                      "group.com.grrreenpetinfoo.onesignal"
+                      "group.com.greeenppettinffoo.onesignal"
                     ]
                   }
                 }

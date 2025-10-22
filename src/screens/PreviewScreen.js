@@ -67,7 +67,7 @@ const PreviewScreen = ({ navigation }) => {
           borderRadius={10} 
           animated={true} 
         />
-        {/* <Text style={[styles.title, {fontFamily: fonts.medium}]}>Loading</Text> */}
+        {/* <Text style={[styles.title, {fontFamily: fonts.medium}]}>Updates...</Text> */}
       </View>
       </ImageBackground>
   );

@@ -93,7 +93,7 @@ const AddHealsScreen = ({ route, navigation }) => {
                 { fontFamily: fonts.regular },
                 isEditMode && form[key] && styles.filledInput
               ]}
-              editable={!isEditMode || key !== 'date'} // date может быть read-only
+              editable={!isEditMode || key !== 'date'} // 
             />
           </View>
         ))}
